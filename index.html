@@ -1,0 +1,126 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>ByteRift | Кибер-группировка</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100;14..32,200;14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <div class="particles"></div>
+
+    <header class="site-header">
+        <div class="container header-container">
+            <div class="logo">
+                <h1 class="glow-red">ByteRift</h1>
+            </div>
+            <nav class="main-nav">
+                <button class="nav-tab" data-tab="tab-home">Главная</button>
+                <button class="nav-tab" data-tab="tab-about">О нас</button>
+                <button class="nav-tab" data-tab="tab-team">Наша команда</button>
+                <button class="nav-tab" data-tab="tab-prices">Цены</button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="content">
+        <div class="container">
+            <!-- Вкладка ГЛАВНАЯ (открывается первой) с лозунгом в одну строку -->
+            <div id="tab-home" class="tab-content active">
+                <div class="slogan-container glass-card">
+                    <div class="slogan-content">
+                        <span class="slogan-badge">ByteRift</span>
+                        <h1 class="main-slogan">ByteRift. Не играем. Выигрываем.</h1>
+                        <div class="slogan-divider"></div>
+                        <p class="slogan-sub">Кибербезопасность без компромиссов</p>
+                        <div class="slogan-icons">
+                            <i class="fas fa-shield-haltered"></i>
+                            <i class="fas fa-bolt"></i>
+                            <i class="fas fa-crown"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Вкладка 2: О НАС -->
+            <div id="tab-about" class="tab-content">
+                <h2><i class="fas fa-info-circle"></i> О нас</h2>
+                <div class="about-card glass-card">
+                    <p>Мы команда <strong class="highlight">ByteRift</strong> — элитное объединение специалистов в области кибербезопасности, OSINT-разведки и стресс-тестирования. Наша цель — обеспечивать защиту и помогать выявлять уязвимости там, где это необходимо. Работаем с 2021 года, соблюдаем кодекс цифровой этики.</p>
+                    <p>ByteRift — это не просто группировка, это братство профессионалов, каждый из которых уникален в своей нише.</p>
+                </div>
+            </div>
+
+            <!-- Вкладка 3: НАША КОМАНДА -->
+            <div id="tab-team" class="tab-content">
+                <h2><i class="fas fa-users"></i> Наша команда</h2>
+                <div class="subnav">
+                    <button class="sub-tab active" data-sub="sub-ddos"><i class="fas fa-network-wired"></i> DDoS</button>
+                    <button class="sub-tab" data-sub="sub-osint"><i class="fas fa-search"></i> OSINT</button>
+                    <button class="sub-tab" data-sub="sub-pentest"><i class="fas fa-shield-haltered"></i> Пентестеры</button>
+                </div>
+
+                <div id="sub-ddos" class="sub-content glass-card active">
+                    <h3><i class="fas fa-bolt"></i> Отряд DDoS</h3>
+                    <ul class="member-list">
+                        <li>RushZ4</li><li>FuryX7</li><li>BiteQ3</li><li>RoarM9</li><li>DashK8</li>
+                    </ul>
+                    <p class="note">Специалисты по стресс-тестированию сетевой инфраструктуры.</p>
+                </div>
+
+                <div id="sub-osint" class="sub-content glass-card">
+                    <h3><i class="fas fa-eye"></i> Отряд OSINT</h3>
+                    <ul class="member-list">
+                        <li>Ttr3yz1</li><li>Zyk3</li><li>Nex0</li><li>GripZ2</li><li>SnapX4</li><li>ClimbR8</li><li>JumpY5</li>
+                    </ul>
+                    <p class="note">Мастера открытых источников, разведка и анализ данных.</p>
+                </div>
+
+                <div id="sub-pentest" class="sub-content glass-card">
+                    <h3><i class="fas fa-key"></i> Пентестеры</h3>
+                    <ul class="member-list">
+                        <li>Kix4</li><li>Zep2</li><li>Vex8</li><li>Nex5</li><li>Tr3yz1</li>
+                    </ul>
+                    <p class="note">Эксперты по тестированию на проникновение и аудиту безопасности.</p>
+                </div>
+            </div>
+
+            <!-- Вкладка 4: ЦЕНЫ -->
+            <div id="tab-prices" class="tab-content">
+                <h2><i class="fas fa-tags"></i> Прайс-лист услуг</h2>
+                <div class="prices-grid">
+                    <div class="price-card glass-card">
+                        <i class="fas fa-globe"></i>
+                        <h3>OSINT</h3>
+                        <p class="price-range">10$ — 400$</p>
+                        <p>Сбор и анализ информации из открытых источников, социальная инженерия.</p>
+                    </div>
+                    <div class="price-card glass-card">
+                        <i class="fas fa-skull-crossbones"></i>
+                        <h3>DDoS</h3>
+                        <p class="price-range">700$ — 10000$</p>
+                        <p>Стресс-тестирование сетей, выявление устойчивости к атакам.</p>
+                    </div>
+                    <div class="price-card glass-card">
+                        <i class="fas fa-bug"></i>
+                        <h3>SNOS</h3>
+                        <p class="price-range">10$ — 20$</p>
+                        <p>Специализированный сервис проверки уязвимостей нулевого дня.</p>
+                    </div>
+                </div>
+                <div class="legal-note glass-card"><i class="fas fa-shield-alt"></i> * Цены указаны в USD, обсуждаются индивидуально. Только для этичных целей.</div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p><i class="far fa-copyright"></i> 2025 ByteRift — цифровой оттенок реальности. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
